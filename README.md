@@ -29,8 +29,8 @@ Experienced supporting semiconductor and automotive manufacturing operations thr
 - n8n, Streamlit
 
 **Tools**
-- Git, Docker, Power BI
-- Power Apps, SharePoint, Excel
+- Git, Docker, REST API
+- Power Platform (Power BI, Power Apps, Power Automate, SharePoint), Microsoft Office( Excel, PowerPoint, Word )
 
 ---
 
