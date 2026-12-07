@@ -18,15 +18,15 @@ Experienced supporting semiconductor and automotive manufacturing operations thr
 - SLAM, PID Control, Sensor Fusion
 - MATLAB / Simulink
 
-**AI & Computer Vision**
-- PyTorch, TensorFlow, YOLO, OpenCV
-- Machine Learning, Deep Learning
-- Object Detection, Image Processing
+**AI Framework & Libraries**
+- PyTorch, Pandas, YOLO
 
-**AI Engineering**
-- RAG, LLM Integration, LangChain
-- LangGraph, API Integration
-- n8n, Streamlit
+**Generative AI & LLMs**
+- RAG, Agentic AI(LangChain, LangGraph, CrewAI), Prompt Engineering
+
+**Computer Vision**
+- OpenCV, OCR, Image Processing, Object Detection, Defect Classification, Roboflow
+
 
 **Tools**
 - Git, Docker, REST API
